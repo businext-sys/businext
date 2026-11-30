@@ -126,20 +126,14 @@ shared-core. No se ha reescrito ninguna pantalla ni componente.
 
 ## 4. Capturas
 
-**Pendientes.** La configuración exige sesión iniciada y no había nadie para iniciarla
-(los agentes no escriben contraseñas). Para hacerlas: inicia sesión en `http://localhost:3000`
-(`main`, antes) — la cookie vale también para `:3100` (esta rama, `pnpm dev:web -- -p 3100`) — y
-guarda en `docs/plans/capturas-configuracion/`, en modo oscuro y claro:
+Hechas el 30/11/2026 en escritorio (1440 px), modo oscuro, con la cuenta owner. Antes = `main` en `6fe51b4`; después = `main` con #229 y #230.
 
-| Antes (`:3000`) | Después (`:3100`) |
-|-----------------|-------------------|
-| `antes-negocio.png` — `/configuration?section=business` | `despues-negocio.png` — `?section=negocio` |
-| `antes-productos.png` — `?section=products` (comisiones arriba) | `despues-equipo.png` — `?section=equipo` (comisiones aquí) |
-| `antes-reserva-online.png` — `?section=booking` | `despues-reservas.png` — `?section=reservas` (con la tarjeta de fidelidad abierta) |
-| `antes-contenido.png` — `?section=content` (9 campos) | `despues-asistente.png` — `?section=asistente` (con «Más opciones» plegado) |
-| `antes-agente-voz.png` — `/voice-agent`, pestaña Configuración | `despues-cuenta.png` — `?section=cuenta` |
-| `antes-empleado.png` — la misma página con un usuario empleado | `despues-empleado.png` — ídem |
-| `antes-movil-ajustes.png` — pestaña Ajustes en `main` (Maestro o simulador) | `despues-movil-ajustes.png` — ídem en esta rama, owner y empleado |
+| Antes | Después |
+|-------|---------|
+| ![](capturas-configuracion/antes-negocio.jpg) Negocio | ![](capturas-configuracion/despues-negocio.jpg) Tu negocio (con locales) |
+| ![](capturas-configuracion/antes-productos.jpg) Productos (comisiones arriba) | ![](capturas-configuracion/despues-equipo.jpg) Equipo y horarios |
+| ![](capturas-configuracion/antes-reserva-online.jpg) Reserva online | ![](capturas-configuracion/despues-reservas.jpg) Reservas y clientes (con fidelidad) |
+| ![](capturas-configuracion/antes-contenido.jpg) Contenido y redes | ![](capturas-configuracion/despues-asistente.jpg) Asistente y redes |
+| ![](capturas-configuracion/antes-agente-voz.jpg) Agente de voz, pestaña Configuración | ![](capturas-configuracion/despues-cuenta.jpg) Cuenta y plan |
 
-Revisar también que `?section=content` en `:3100` abre «Asistente y redes» y baja a «Ideas para
-tus redes».
+Sin capturar: modo claro, usuario empleado y la app móvil (no hay cuenta de empleado de prueba ni simulador abierto).

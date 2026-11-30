@@ -76,6 +76,8 @@ Variables en `apps/web/.env.local` (gitignored):
 ```env
 # Requeridas para arrancar y autenticar
 NEXT_PUBLIC_API_BASE=http://localhost:8000        # URL del backend, SIN /api
+# Si el 8000 lo usa otro proyecto (p. ej. mama), arranca el backend con --port 8010
+# y apunta aquí: si /auth/me responde otro backend, todo sale «Acceso restringido».
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 NEXT_PUBLIC_SUPABASE_URL=https://<proyecto>.supabase.co
 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=<anon/publishable key>
